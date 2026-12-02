@@ -1,0 +1,21 @@
+{
+ "corpus": "my/sabah/acts",
+ "path": "malaysia/sabah/acts",
+ "acts": 37,
+ "future_branch": "future",
+ "publisher": "State Attorney-General's Chambers, Sabah (Sabah Lawnet)",
+ "name": "Sabah",
+ "code": "MY-12",
+ "language": "en",
+ "coverage": "37 acts, 37 dated versions from 2010-07-01 to 2026-10-01; current text only, as the publisher gave it",
+ "history": "current-only",
+ "history_from": "2010-07-01",
+ "record_to": "2026-11-05",
+ "checked_on": "2026-11-05",
+ "record_note": "Publisher: State Attorney-General's Chambers, Sabah (Sabah Lawnet).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/sec-0*([0-9]+[a-z]?)\\.md",
+  "cites": "([Ss]ection|s\\.|§) ?{n}([^0-9a-zA-Z]|$)"
+ }
+}
