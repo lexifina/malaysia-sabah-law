@@ -27,7 +27,7 @@ Version dates come from the source evidence stated in each version's note. The i
 
 ## How it is built
 
-Lexifina reads the sources listed here and records each act's dated versions, and the laws that made each change, in one corpus file. `tools/build.py` writes this repository from that file, and the same corpus always gives the same commit hashes; `REPRODUCE.md` gives the details and the checks. A model (Claude) wrote Lexifina's code; it wrote no legal text, and no model runs when the history is built.
+Lexifina reads the sources listed here and records each act's dated versions, and the laws that made each change, in one corpus file. `tools/build.py` writes this repository from that file, and the same corpus always gives the same commit hashes; `REPRODUCE.md` gives the details and the checks. A model wrote Lexifina's code; it wrote no legal text, and no model runs when the history is built.
 
 The text layer of each PDF (no OCR) becomes one file per Article or section. The cover, the arrangement of sections or articles, the "FOR REFERENCE ONLY" stamp, the "Sabah Lawnet" watermark, page numbers, footnotes and the "List of Amendments" tables are left out. Amendment notes printed in the text stay as printed. Part and Chapter headings stand above the first provision under them; each provision's heading is the line before its text.
 

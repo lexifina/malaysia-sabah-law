@@ -107,13 +107,13 @@ A second build from the same corpus into an empty folder gave identical hashes f
 
 ## What AI did and did not do
 
-The scripts that read the sources and build this repository were written by Claude Code running Claude Opus 5.5 (`claude-opus-5-5`) under Lexifina's direction.
+The scripts that read the sources and build this repository were written by an AI model under Lexifina's direction.
 
 No model wrote, translated or corrected legal text. No model runs at build time. Every word of law in this repository comes from the official sources above.
 
 The commit messages are written by `build.py` from the source data.
 
 Model use at data-build time:
-- Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Sabah Lawnet PDFs.
-- Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Sabah Lawnet PDFs.
-- OpenAI Codex (GPT-6) prepared job 161’s data-part script, selected the source PDF’s printed latest-amendment effective date, and wrote metadata and checks. Legal wording was extracted from the official PDF text layer and independently compared with that PDF; no model-generated law text or OCR was used.
+- An AI model wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Sabah Lawnet PDFs.
+- An AI model wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Sabah Lawnet PDFs.
+- An AI model prepared job 161’s data-part script, selected the source PDF’s printed latest-amendment effective date, and wrote metadata and checks. Legal wording was extracted from the official PDF text layer and independently compared with that PDF; no model-generated law text or OCR was used.
