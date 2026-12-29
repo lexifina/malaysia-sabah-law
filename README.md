@@ -12,7 +12,7 @@ It follows the shared design of [lexifina/global-law](https://github.com/lexifin
 
 | Folder | What |
 | --- | --- |
-| `constitution/` | the Constitution of the State of Sabah: `000-title.md`, one file per Article, one per Schedule |
+| `constitution/constitution/` | the Constitution of the State of Sabah: `000-title.md`, one file per Article, one per Schedule |
 | one folder per Ordinance or Enactment (by its short title) | the law: `000-title.md`, one file per section, one per Schedule |
 
 The Constitution comes first; the Ordinances and Enactments follow in parts of about fifty, in the order of Lawnet's "Sabah Laws" list. Subsidiary legislation and laws Lawnet lists as repealed or not yet in force are not included. A law is left out until it can be read reliably: PDFs with tables or forms the independent check below does not find in the same order, and PDFs without a "FOR REFERENCE ONLY" month.
