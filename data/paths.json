@@ -1,0 +1,87 @@
+{
+"layout": "<kind>/<year>/<number>",
+"since": "2026-12-29",
+"note": "Act folders before the layout move were named by the act id (slug); paths maps each id to its folder. \"place\" gives a new act its folder; an act no rule places is held.",
+"paths": {
+"administrative-divisions-ordinance-cap-167-vol-vii": "ordinance/administrative-divisions-ordinance-cap-167-vol-vii",
+"agricultural-produce-board-enactment-1981": "enactment/1981/agricultural-produce-board",
+"agriculture-fertilizer-enactment-2025": "enactment/2025/agriculture-fertilizer",
+"amanah-rakyat-negeri-sabah-enactment-1990": "enactment/1990/amanah-rakyat-negeri-sabah",
+"animal-enactment-2015": "enactment/2015/animal",
+"animal-welfare-enactment-2015": "enactment/2015/animal-welfare",
+"antiquities-and-treasure-trove-enactment-1977": "enactment/1977/antiquities-and-treasure-trove",
+"application-of-laws-ordinance-cap-6-vol-i": "ordinance/application-of-laws-ordinance-cap-6-vol-i",
+"civil-list-enactment-1963": "enactment/1963/civil-list",
+"community-development-leaders-enactment-1981": "enactment/1981/community-development-leaders",
+"constitution": "constitution/constitution",
+"control-of-islamic-religious-schools-enactment-1991": "enactment/1991/control-of-islamic-religious-schools",
+"country-land-utilization-ordinance-1962": "ordinance/1962/country-land-utilization",
+"credit-corporation-enactment-1981": "enactment/1981/credit-corporation",
+"delegation-of-powers-enactment-1963": "enactment/1963/delegation-of-powers",
+"dogs-ordinance-1960": "ordinance/1960/dogs",
+"drainage-and-irrigation-ordinance-1956": "ordinance/1956/drainage-and-irrigation",
+"electronic-government-activities-enactment-2014": "enactment/2014/electronic-government-activities",
+"emblems-and-names-prevention-of-improper-use-enactment-1979": "enactment/1979/emblems-and-names-prevention-of-improper-use",
+"energy-commission-of-sabah-enactment-2023": "enactment/2023/energy-commission-of-sabah",
+"environment-protection-enactment-2002": "enactment/2002/environment-protection",
+"fatwa-enactment-2004": "enactment/2004/fatwa",
+"federal-territory-of-labuan-enactment-1984": "enactment/1984/federal-territory-of-labuan",
+"feed-enactment-2021": "enactment/2021/feed",
+"fees-enactment-1981": "enactment/1981/fees",
+"forest-timber-enactment-2015": "enactment/2015/forest-timber",
+"gas-supply-enactment-2023": "enactment/2023/gas-supply",
+"general-loan-and-stock-ordinance-cap-51-vol-ii": "ordinance/general-loan-and-stock-ordinance-cap-51-vol-ii",
+"government-trust-funds-enactment-1964": "enactment/1964/government-trust-funds",
+"guardianship-of-infants-ordinance-cap-54-vol-ii": "ordinance/guardianship-of-infants-ordinance-cap-54-vol-ii",
+"housing-and-town-development-authority-enactment-1981": "enactment/1981/housing-and-town-development-authority",
+"inquiry-commissions-enactment-1981": "enactment/1981/inquiry-commissions",
+"korporasi-pembangunan-desa-sabah-enactment-1981": "enactment/1981/korporasi-pembangunan-desa-sabah",
+"kota-kinabalu-municipal-council-change-of-status-enactment-1978": "enactment/1978/kota-kinabalu-municipal-council-change-of-status",
+"kudat-town-board-change-of-status-enactment-1982": "enactment/1982/kudat-town-board-change-of-status",
+"labuan-municipal-council-change-of-status-enactment-1981": "enactment/1981/labuan-municipal-council-change-of-status",
+"legislative-assembly-elected-members-enactment-1965": "enactment/1965/legislative-assembly-elected-members"
+},
+"place": [
+[
+"([a-z0-9-]+)-enactment-(1[6-9]\\d\\d|20[0-2]\\d)",
+"enactment/\\2/\\1"
+],
+[
+"[a-z0-9-]+-ordinance-cap-[0-9a-z-]+",
+"ordinance/\\g<0>"
+],
+[
+"([a-z][a-z-]*?)-(1[6-9]\\d\\d|20[0-2]\\d)-(\\d\\d)-(\\d\\d)-([0-9a-z-]+)",
+"\\1/\\2/\\3-\\4-\\5"
+],
+[
+"([a-z][a-z-]*?)-(1[6-9]\\d\\d|20[0-2]\\d)-([0-9][0-9a-z-]*)",
+"\\1/\\2/\\3"
+],
+[
+"([a-z][a-z-]*?)-(\\d[0-9a-z]*)-(1[6-9]\\d\\d|20[0-2]\\d)",
+"\\1/\\3/\\2"
+],
+[
+"([a-z0-9-]+)-regulations?-(1[6-9]\\d\\d|20[0-2]\\d)",
+"regulation/\\2/\\1"
+],
+[
+"([a-z0-9-]+)-(act|law|code|ordinance|rules|statute|decree|order)-(1[6-9]\\d\\d|20[0-2]\\d)",
+"\\2/\\3/\\1"
+],
+[
+"([a-z][a-z0-9-]+)-(1[6-9]\\d\\d|20[0-2]\\d)",
+"act/\\2/\\1"
+],
+[
+"(constitu\\w*|konstitu\\w*|verfassung|grundgesetz|lei-organica|ustava|ustav)(-.*)?",
+"constitution/\\g<0>"
+],
+[
+"(cod|kodeks|kodeksi|kodik|kod|codice|code|kodex)[a-z]*-.+",
+"code/\\g<0>"
+]
+],
+"unplaced": "hold"
+}
